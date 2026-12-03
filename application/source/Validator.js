@@ -182,7 +182,8 @@ enyo.kind({
                             components: [
                                 {
                                     name: "password",
-                                    kind: "Input",
+                                    kind: "PasswordInput",
+                                    revealable: true,
                                     inputType: "password",
                                     value: "",
                                     spellcheck: false,
